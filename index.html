@@ -58,7 +58,7 @@
       font-size: 0.95rem;
     }
     ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
+    li { margin-bottom: 10px; }
     a { color: var(--gold); }
     footer {
       margin-top: 32px;
@@ -72,26 +72,38 @@
 <body>
   <main class="container">
     <h1>Privacy Policy — SRMCommute</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 3, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> RoRat</p>
+    <p class="meta"><strong>Effective Date:</strong> December 10, 2026 &nbsp;|&nbsp; <strong>Developer:</strong> RoRat &nbsp;|&nbsp; <strong>Applies To:</strong> Android App &amp; Web App</p>
 
     <div class="disclaimer">
-      <strong>Unofficial App Disclaimer:</strong> SRMCommute is an independent, student-built companion application. It is not affiliated with, endorsed by, or officially connected to SRM Institute of Science and Technology (SRMIST).
+      <strong>Unofficial App Disclaimer:</strong> SRMCommute is an independent, student-built companion application. It is not affiliated with, endorsed by, or officially connected to SRM Institute of Science and Technology (SRMIST), Indian Railways, CRIS (RailOne), or Southern Railway.
     </div>
 
     <p>
-      This Privacy Policy explains how <strong>SRMCommute</strong> handles your information. The app is designed with a privacy-first approach: your academic schedule, commute preferences, and professor notifications are kept locally on your device.
+      This Privacy Policy explains how <strong>SRMCommute</strong> (both the Android app and the web app) handles your information. The app is designed with a privacy-first approach: your academic schedule, location pins, pass scans, and professor notifications are processed locally on your device.
     </p>
 
     <h2>1. Information We Process &amp; How It Is Used</h2>
     <ul>
       <li>
-        <strong>SRM Academia Credentials &amp; Academic Schedule:</strong> When you sign in, your SRM Academia credentials are transmitted over encrypted HTTPS solely to authenticate and fetch your timetable, day orders, and academic calendar. Your credentials are never sold, shared with third parties, or stored permanently on external servers. Fetched schedule data is cached locally on your device for offline access.Saved commute settings, professor filter rules, and scheduled exam/assignment items are backed up per account over HTTPS so they persist across devices (while raw WhatsApp notifications are still parsed locally on-device).
+        <strong>SRM Academia Credentials &amp; Academic Schedule:</strong> When you sign in, your SRM Academia credentials are transmitted over encrypted HTTPS solely to authenticate and fetch your timetable, day orders, and academic calendar. Your credentials are never sold, shared with third parties, or stored permanently on external servers. Fetched schedule data is cached locally on your device (Android storage or browser local storage) for offline access. Saved commute settings, professor filter rules, and scheduled exam/assignment items are backed up per account over HTTPS so they persist across devices (while raw WhatsApp notifications are still parsed locally on-device).
       </li>
       <li>
-        <strong>Notification Access (WhatsApp Professor Filters):</strong> Notification Listener access is completely optional and only active if you explicitly enable it in Android Settings. When enabled, SRMCommute reads incoming WhatsApp notifications <strong>100% locally on your device</strong> to match messages from professor phone numbers or groups you configure, extract exam/assignment dates, and display them in your local Prof Feed and Calendar. <strong>No notification text, message content, or contact details are ever uploaded, transmitted, or shared off your device.</strong>
+        <strong>Location &amp; Geofencing — Optional, Android App Only (ID Card Exit Guard &amp; RailOne Alerts):</strong> Location permission is completely optional and only active if you turn on location-based reminders. When you pin your home location for the <strong>ID Card Exit Guard</strong>, SRMCommute uses Android's Geofencing API to alert you when you step outside your chosen radius (15m–200m) so you do not forget your SRM ID card. When you enable <strong>RailOne Ticket Reminders</strong>, on-device geofences around your boarding station and Potheri (POTI) remind you to book or check your ticket before entering the station booking zone. <strong>Your saved home coordinates and live GPS location remain 100% on your device and are never uploaded, stored on our servers, or shared with anyone.</strong>
       </li>
       <li>
-        <strong>Commute Preferences &amp; Alarms:</strong> Your chosen boarding station, walking/prep time buffers, saved tasks, and wake-up alarm schedules are stored locally on your device using Android's local storage.
+        <strong>Camera &amp; Photos — Optional, Android App Only ("Scan Pass"):</strong> If you tap <strong>Scan Pass</strong> or share a RailOne ticket/pass screenshot with SRMCommute, the image is processed <strong>100% locally on your device</strong> using on-device text recognition (Google ML Kit) to extract your season pass type and expiry date. Images are discarded immediately after reading the expiry date and are never uploaded off your device.
+      </li>
+      <li>
+        <strong>Notification Access — Optional, Android App Only (WhatsApp Professor Filters):</strong> Notification Listener access is completely optional and only active if you explicitly enable it in Android Settings. When enabled, SRMCommute reads incoming WhatsApp notifications <strong>100% locally on your device</strong> to match messages from professor phone numbers or groups you configure, extract exam/assignment dates, and display them in your local Prof Feed and Calendar. <strong>No notification text, message content, or contact details are ever uploaded, transmitted, or shared off your device.</strong>
+      </li>
+      <li>
+        <strong>Commute Preferences, Live Train Status &amp; Alarms:</strong> Your chosen boarding station (Chennai Beach to Tambaram), walking/prep time buffers, saved tasks, and wake-up alarm schedules are stored locally on your device. When you tap <strong>Check Live Delay</strong>, only the train number and station code are sent over HTTPS to fetch live running status and platform details—no personal information or GPS location is attached.
+      </li>
+      <li>
+        <strong>External Apps (RailOne &amp; Where Is My Train):</strong> Tapping <strong>Open RailOne</strong> or <strong>Where Is My Train</strong> launches those third-party apps on your device. SRMCommute cannot access your RailOne account, tickets, or payment details, and those apps are governed by their own privacy policies.
+      </li>
+      <li>
+        <strong>Version Checks &amp; Basic Usage Telemetry:</strong> To notify users of required app updates and monitor active usage across Android and Web, SRMCommute checks our update policy and records minimal active-device metadata (a generated device ID, app version code, platform channel, and signed-in student email).
       </li>
     </ul>
 
@@ -102,18 +114,18 @@
 
     <h2>3. Data Security</h2>
     <p>
-      All network communication between the app and its sync server uses HTTPS (TLS) encryption. Local app data is stored within Android's sandboxed private app storage.
+      All network communication between the app and its sync server uses HTTPS (TLS) encryption. Local app data—including your home geofence coordinates, season pass expiry date, and Prof Feed items—is stored within Android's sandboxed private app storage (or your browser's local storage on the web app).
     </p>
 
     <h2>4. Data Retention &amp; Deletion</h2>
     <p>
-      Because your timetable, tasks, and notification-parsed items are stored locally on your device, you remain in full control of your data:
+      Because your timetable, home pin, pass details, tasks, and notification-parsed items are stored locally on your device, you remain in full control of your data:
     </p>
     <ul>
       <li>You can log out at any time from <strong>Settings &rarr; Log Out</strong> to clear your active session.</li>
-      <li>You can delete individual professor filter rules, exams, or assignments inside the app.</li>
-      <li>You can revoke Notification Access at any time in Android Settings.</li>
-      <li>Clearing the app's storage or uninstalling SRMCommute permanently deletes all locally stored data.</li>
+      <li>You can clear your saved home pin, disable ID Card or RailOne alerts, or delete individual professor rules, exams, and assignments inside the app.</li>
+      <li>You can revoke Location, Camera, or Notification Access at any time in Android Settings.</li>
+      <li>Clearing the app's storage (or browser site data on web) or uninstalling SRMCommute permanently deletes all locally stored data.</li>
     </ul>
 
     <h2>5. Children's Privacy</h2>
@@ -128,7 +140,7 @@
 
     <h2>7. Contact Us</h2>
     <p>
-      If you have any questions or concerns about this Privacy Policy, please contact:
+      If you have any questions, concerns, or data deletion requests regarding this Privacy Policy, please contact:
       <br />
       <a href="mailto:roratpapayaa@gmail.com">roratpapayaa@gmail.com</a>
     </p>
