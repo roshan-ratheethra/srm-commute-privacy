@@ -3,5 +3,8 @@
   "latestVersionCode": 3,
   "latestVersionName": "beta v1.1.1",
   "downloadUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
+  "updateUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
+  "apkUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
+  "url": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
   "message": "New update available! Download beta v1.1.1."
 }
