@@ -1,7 +1,7 @@
 {
-  "minVersionCode": 2,
+  "minVersionCode": 3,
   "latestVersionCode": 3,
   "latestVersionName": "beta v1.1.1",
   "downloadUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
-  "message": "New update available!"
+  "message": "New update available! Download beta v1.1.1."
 }
