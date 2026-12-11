@@ -1,6 +1,7 @@
 {
   "minVersionCode": 2,
-  "killSwitchTitle": "Update Available — beta v1.1",
-  "killSwitchMessage": "SRMCommute beta v1.1 is here with 18 stations, RailOne reminders, and the ID Card Exit Guard. Tap below to update—your login and settings stay saved.",
-  "updateUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk"
+  "latestVersionCode": 3,
+  "latestVersionName": "beta v1.1.1",
+  "downloadUrl": "https://github.com/roshan-ratheethra/srm-commute-privacy/releases/latest/download/SRMCommute-Beta.apk",
+  "message": "New update available!"
 }
